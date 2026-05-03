@@ -1,0 +1,22 @@
+# depslib dependency file v1.0
+1777457227 source:c:\users\hp i3\desktop\c++\election2026\main.cpp
+	<iostream>
+	"Personne.h"
+	"Candidat.h"
+
+1777457103 c:\users\hp i3\desktop\c++\election2026\personne.h
+	<iostream>
+	<string>
+
+1777457037 source:c:\users\hp i3\desktop\c++\election2026\personne.cpp
+	<iostream>
+	"Personne.h"
+
+1777455577 source:c:\users\hp i3\desktop\c++\election2026\candidat.cpp
+	<iostream>
+	"Personne.h"
+	"Candidat.h"
+
+1777457725 c:\users\hp i3\desktop\c++\election2026\candidat.h
+	"Personne.h"
+
